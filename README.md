@@ -64,7 +64,7 @@ Solutions are synced using **LeetSync**, which helps track:
 
 ## 🔗 Connect With Me
 
-- **GitHub:** [@argon2203](https://github.com/argon2203)
+- **GitHub:** [@argon2203](https://github.com/aaryan2203)
 - **LeetCode:** [My LeetCode Profile](https://leetcode.com/u/argon2203/)
 
 ---
